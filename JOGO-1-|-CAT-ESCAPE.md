@@ -2,7 +2,7 @@
 #**OUTROS JOGOS: [https://tiagop85.github.io/](https://tiagop85.github.io/)**
 ***
 
-#**LINK PARA O JOGO: [CAT ESCAPE](https://tiagop85.github.io/CatEscape)**
+#**LINK PARA O JOGO 1: [CAT ESCAPE](https://tiagop85.github.io/CatEscape)**
 ![CAT ESCAPE](https://github.com/tiagop85/CatEscape/blob/master/imagens/banner/banner%202.png)
 
 ## OBJETIVO:
