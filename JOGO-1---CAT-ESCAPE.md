@@ -38,7 +38,7 @@ _* Baseado no jogo: FREEWAY (Atari)_
 * 15s -  0s: As velocidades dos carros variam entre 700, 800 e 900 apenas
 
 ## DESENVOLVEDORES:
-* [https://www.facebook.com/dayvison.lemos](Dayvison Lemos)
+* [Dayvison Lemos](https://www.facebook.com/dayvison.lemos)
 * [Thomas Silva](https://www.facebook.com/thomasilva)
 * [Tiago Parente](https://www.facebook.com/tiago.parente.85)
 
